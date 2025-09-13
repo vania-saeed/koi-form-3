@@ -1,0 +1,40 @@
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title class="outline">Koi's Snack Order</title>
+    <link href="style.css" rel="stylesheet"/>
+    <link rel=stylesheet href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&display=swap">
+ </head>
+ <body>
+   <div class="textbook">
+   <section>
+    <div class="title">
+     <h1><span class="highlight">Koi's</span> Snack Order</h1>
+     <h2>Please Help him Pick His snack for today</h2>
+     <p>Just pick your favourite ingredients from the menu below and combine them to make him a snack!</p>
+     </div>
+   </section>
+   <section>
+    <h3>Snack Form</h3>
+    <form action="#">
+    <div class="fruits">
+    <fieldset>
+        <legend>what fruits would you like to add</legend>
+          <button type="button" class="fruit" onclick="SnackMaker('strawberry')">strawberry</button>
+          <button type="button" class="fruit" onclick="SnackMaker('coconut')">coconut</button>
+          <button type="button" class="fruit" onclick="SnackMaker('mango')">mango</button>
+          <button type="button" class="fruit" onclick="SnackMaker('kiwi')">kiwi</button>
+     </div>  
+          <div class="mixbox">
+          <button type="button" class="mixx" onclick="SnackMix ()">Mix</button>
+          </div>
+              <p id="snackMessage"></p>
+              <img id="snackImage" style="display:none;max-width:200px; margin-top:10px;">
+        </fieldset>
+    </form>
+   </section>
+   <script src="code.js" defer></script>
+</body>
+ </html>

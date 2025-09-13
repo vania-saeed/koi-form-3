@@ -1,0 +1,109 @@
+body {
+    background-color:rgb(126, 154, 77);
+    margin:20px;
+    
+}
+h1,p,h3,legend,label{
+    color:rgb(160, 231, 202);
+    text-align:center;
+    -webkit-text-stroke:  rgb(225, 225, 239); 
+    font-family:'Pixelify Sans',sans-serif;
+    border-radius: 30px;
+}
+h2{
+    color:rgb(137, 156, 59);
+    text-align:center;
+    font-family:'Pixelify Sans',sans-serif;
+}
+.highlight{          /*to change color of a ssingle word in a sentence*//*used a span tag around the world*/
+    color:rgb(219, 119, 83);
+    border:20px;
+}
+
+.textbook{   /*added textbook class inside div from start to finish on all text to wrap in the box*/
+    display: flex;
+    flex-direction: column;
+    /*border:5px solid rgb(116, 180, 145); /*to add a border around all text*/
+    border-radius:40px; /*for rounded corners*/
+    background-color:rgb(71, 118, 67);
+    width:1000px;
+    margin:0 auto;
+    height:auto;
+    align-items: center;
+    gap:20px;
+    }
+.outline {
+  font-size: 60px;
+  color: white;                     /* text fill color */
+  -webkit-text-stroke: 5px rgb(117, 117, 235);    /* stroke thickness + color */
+}
+
+fieldset{
+    border: none;
+    margin-bottom: 0;
+    padding: 0;
+    margin: 0;
+}
+input[type="checkbox"] {
+  display: none;
+}
+button.fruit{
+    display: flex; 
+    background-color: rgb(194, 224, 138);
+    height: 200px;
+    width: 200px;
+    border-radius: 30px;
+    align-items: flex-end;
+    justify-content: center;
+    padding-bottom: 10px;
+    border: 6px solid;
+    border-color: rgb(227, 74, 74);
+    cursor: pointer;         /* makes it feel clickable */
+  transition: all 0.2s ease;
+}
+.mixbox{
+  display: flex;
+  width:100%;
+  flex-basis: 100%;
+  align-items: center;
+  height:auto;
+  justify-content:center;
+  align-items:start;
+  margin-top: 20px;
+}
+.mixx{
+  background-color: rgb(194, 224, 138);
+  justify-content: flex-start;
+  text-align: center;
+  width:100px;
+  height: 50px;
+  border-radius: 20px;
+}
+/*button.fruit:hover{
+  background-color: lightcoral;
+}*/
+button.fruit:focus{
+  border-color: gold;            /* highlight border */
+  box-shadow: 0 0 10px gold;     /* glowing effect */
+}
+.fruits fieldset{
+    display: flex;
+    
+    width: 900px;
+    height:auto;
+    justify-content:space-evenly;
+    border-radius: 20px;
+    padding-top: 15;
+    
+
+    
+}
+.fruits legend {
+  margin-bottom: 25px;
+}
+input[type="button"]:checked + .fruit {
+
+  border-color: gold;            /* highlight border */
+  box-shadow: 0 0 10px gold;     /* glowing effect */
+}
+  
